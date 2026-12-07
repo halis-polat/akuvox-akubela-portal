@@ -1,0 +1,1 @@
+(()=>{const v='V2.4.85';window.AKUVOX_PORTAL_VERSION=v;document.title=document.title.replace('V2.4.84',v);for(const e of document.querySelectorAll('.topbar .version,.footer'))e.textContent=e.textContent.replace('V2.4.84',v);})();

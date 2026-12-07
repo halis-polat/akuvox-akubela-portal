@@ -1,0 +1,317 @@
+{
+  "version": "V2.4.250",
+  "presets": {
+    "Akıllı otel": [
+      [
+        "Oda kilidi",
+        [
+          "Akıllı kilit"
+        ],
+        [
+          [
+            "Kart okuyucu"
+          ],
+          [
+            "GRMS RF kart tanımlama"
+          ],
+          [
+            "Geçici PIN"
+          ]
+        ]
+      ],
+      [
+        "Oda kontrol paneli",
+        [
+          "Akıllı ev paneli"
+        ],
+        [
+          [
+            "Zigbee"
+          ],
+          [
+            "Ekran (inç)",
+            4
+          ]
+        ]
+      ],
+      [
+        "Fan coil kontrolü",
+        [
+          "Akıllı ev paneli",
+          "İklimlendirme / termostat"
+        ],
+        [
+          [
+            "Fan coil"
+          ],
+          [
+            "3 hızlı fan kontrolü"
+          ]
+        ]
+      ],
+      [
+        "Oda gateway",
+        [
+          "Gateway"
+        ],
+        [
+          [
+            "Zigbee"
+          ]
+        ]
+      ]
+    ],
+    "KNX villa": [
+      [
+        "KNX panel",
+        [
+          "Akıllı ev paneli"
+        ],
+        [
+          [
+            "KNX"
+          ],
+          [
+            "KNX bus besleme (V DC)",
+            24
+          ],
+          [
+            "AUX besleme (V DC)",
+            24
+          ]
+        ]
+      ],
+      [
+        "Aktüatör",
+        [
+          "Röle / aktüatör",
+          "Gateway"
+        ],
+        [
+          [
+            "KNX"
+          ],
+          [
+            "Röle sayısı",
+            4
+          ]
+        ]
+      ],
+      [
+        "Giriş kilidi",
+        [
+          "Akıllı kilit"
+        ],
+        [
+          [
+            "Parmak izi"
+          ],
+          [
+            "Mobil uygulamayla uzaktan açma"
+          ]
+        ]
+      ]
+    ],
+    "Akıllı apartman": [
+      [
+        "Dış kapı paneli",
+        [
+          "Kapı paneli"
+        ],
+        [
+          [
+            "SIP"
+          ],
+          [
+            "Kart okuyucu"
+          ],
+          [
+            "Kamera"
+          ]
+        ]
+      ],
+      [
+        "İç monitör",
+        [
+          "İç ortam monitörü"
+        ],
+        [
+          [
+            "SIP"
+          ],
+          [
+            "Görüntülü interkom"
+          ]
+        ]
+      ],
+      [
+        "Daire kilidi",
+        [
+          "Akıllı kilit"
+        ],
+        [
+          [
+            "PIN erişimi"
+          ],
+          [
+            "Mobil uygulamayla uzaktan açma"
+          ]
+        ]
+      ]
+    ],
+    "Aydınlatma otomasyonu": [
+      [
+        "Dimmer",
+        [
+          "Aydınlatma",
+          "Akıllı ev paneli"
+        ],
+        [
+          [
+            "Dimmer çıkışı"
+          ]
+        ]
+      ],
+      [
+        "RGBW sürücü",
+        [
+          "Aydınlatma"
+        ],
+        [
+          [
+            "RGBW LED kontrolü"
+          ]
+        ]
+      ],
+      [
+        "Renk sıcaklığı kontrolü",
+        [
+          "Aydınlatma"
+        ],
+        [
+          [
+            "CCT LED kontrolü"
+          ]
+        ]
+      ],
+      [
+        "Yük anahtarlama",
+        [
+          "Röle / aktüatör",
+          "Akıllı ev paneli"
+        ],
+        [
+          [
+            "Röle sayısı",
+            2
+          ],
+          [
+            "Rezistif yük (A/kanal)",
+            10
+          ]
+        ]
+      ]
+    ],
+    "İklimlendirme": [
+      [
+        "Fan coil kontrolü",
+        [
+          "Akıllı ev paneli",
+          "İklimlendirme / termostat"
+        ],
+        [
+          [
+            "Fan coil"
+          ],
+          [
+            "3 hızlı fan kontrolü"
+          ]
+        ]
+      ],
+      [
+        "Oransal vana kontrolü",
+        [
+          "Akıllı ev paneli",
+          "İklimlendirme / termostat"
+        ],
+        [
+          [
+            "0–10 V vana kontrolü"
+          ]
+        ]
+      ],
+      [
+        "Ortam sensörü",
+        [
+          "Sensör"
+        ],
+        [
+          [
+            "Sıcaklık sensörü"
+          ],
+          [
+            "Nem sensörü"
+          ]
+        ]
+      ]
+    ],
+    "Güvenlik": [
+      [
+        "Biyometrik kilit",
+        [
+          "Akıllı kilit"
+        ],
+        [
+          [
+            "Parmak izi"
+          ],
+          [
+            "Yüz tanıma"
+          ]
+        ]
+      ],
+      [
+        "Kapı paneli",
+        [
+          "Kapı paneli"
+        ],
+        [
+          [
+            "Kart okuyucu"
+          ],
+          [
+            "Kamera"
+          ]
+        ]
+      ],
+      [
+        "Çevresel sensör",
+        [
+          "Sensör"
+        ],
+        [
+          [
+            "Zigbee"
+          ]
+        ]
+      ],
+      [
+        "Giriş / alarm kontrolü",
+        [
+          "Röle / aktüatör",
+          "Gateway",
+          "Otomasyon kontrolörü"
+        ],
+        [
+          [
+            "Dijital giriş"
+          ],
+          [
+            "Kuru kontak"
+          ]
+        ]
+      ]
+    ]
+  },
+  "note": "Tasarım önerisi, üretici uyumluluk onayı değildir. Sayısal varsayılanlar düzenlenebilir örnek proje kriterleridir."
+}

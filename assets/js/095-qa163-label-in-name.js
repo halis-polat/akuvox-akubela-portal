@@ -1,0 +1,1 @@
+(()=>{for(const b of document.querySelectorAll('#view-catalog .k60-card .k60-open')){const m=b.closest('.k60-card')?.querySelector('.k60-model')?.textContent.trim();if(m)b.setAttribute('aria-label',`Kartı aç — ${m}`);}})();

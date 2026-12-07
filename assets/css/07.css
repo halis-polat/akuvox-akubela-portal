@@ -1,0 +1,7 @@
+
+.p69-card{cursor:pointer}.p69-card img,.p69-heroimage img{width:100%;height:100%;object-fit:contain;object-position:center;max-height:100%;max-width:100%;display:block}
+.p69-card .k60-card-media{background:linear-gradient(155deg,#f8f9fd,#fcf6ef)}
+.p69-screen[hidden],.p69-panel[hidden],.p69-panel [data-p69-fact][hidden]{display:none!important}
+.p69-scope{display:block;margin-top:4px;color:#69717e;font-size:11px}
+.p69-modal .k60-modalcontent{overscroll-behavior:contain}
+@media(max-width:600px){.p69-card .k60-card-media{min-height:168px}}

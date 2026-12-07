@@ -1,0 +1,9 @@
+
+/* QA-08: role name fits its content; preserve desktop styles and nav local scrolling. */
+@media(max-width:600px){
+ .topbar .top-right{min-width:0;flex-shrink:0}
+ .topbar .avatar{width:auto;min-width:34px;padding:0 7px;white-space:nowrap;flex-shrink:0}
+ .topbar .crumb{min-width:0;overflow-wrap:anywhere}
+ .topbar .version{white-space:nowrap}
+ .nav{min-width:0;max-width:calc(100% - 18px);overflow-x:auto}
+}

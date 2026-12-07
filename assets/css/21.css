@@ -1,0 +1,17 @@
+
+/* WCAG 2.2 AA targeted contrast / keyboard indicator overrides. Layout unchanged. */
+:root{--muted:#536b84}
+.crumb{color:#526b85}.stat span,.muted,.empty{color:#536b80}.footer{color:#536779}.nav-label{color:#a2b9d5}
+.k60-kicker{color:#9b5324}.k60-model{color:#526b7c}.k60-counter{color:#526b7c}.k60-panelintro,.k60-modalhead span,.k60-footer,.k60-metrics small,.k60-figure figcaption{color:#526b7c}
+.k60-fact strong,.k60-fact small{color:#526b7c}
+.k60-open{background:#a45b25;border-color:#a45b25}
+.k60-tabbar button[aria-selected="true"]{background:#a45b25;border-color:#a45b25}
+.k62-modal .k60-tabbar button[aria-selected="true"]{background:#147769;border-color:#147769}
+.p73-docs a,.p74-docs a,.p75-docs a,.p76-docs a,.p77-docs a,.p78-docs a,.p79-docs a{color:#a14b20}
+/* A two-tone ring remains visible on both light and dark surfaces. */
+:where(button,a[href],input,select,textarea,[tabindex]):focus-visible{outline:3px solid #174b86!important;outline-offset:2px!important;box-shadow:0 0 0 2px #fff!important;scroll-margin:7px}
+.k60-panel:focus-visible{outline-offset:-3px!important}
+html{scroll-padding-top:88px}
+@media(max-width:600px){html{scroll-padding-top:70px}}
+input::placeholder,textarea::placeholder{color:#526b7c;opacity:1}
+

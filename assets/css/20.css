@@ -1,0 +1,14 @@
+
+#p107_PT_12A_2_WZS_Card .k60-card-media img,#p107_PT_12A_2_WZS_Shade .k60-heroimage img{max-width:100%;max-height:170px;object-fit:contain}
+#p107_PT_12A_2_WZS_Card .k60-card-media{min-height:170px;display:grid;place-items:center}
+.p107-no-photo{display:grid;place-items:center;gap:.55rem;text-align:center;padding:1.2rem;color:#64748b;font-size:.85rem;min-height:146px}
+.p107-no-photo b{font-size:1rem;color:#334155}
+.p107-source-note{padding:10px 12px;border:1px solid #e2e8f0;border-radius:10px;font-size:12px;margin:12px 0;background:#f8fafc;color:#334155}
+.p107-source-note a{color:#2563eb}
+.p107-detailhead{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.p107-detailhead small{display:block;font-size:12px;opacity:.8}
+.p107-contact{margin-top:10px;color:#475569}
+.p107-warning{border-left:3px solid #a16207;padding:8px 10px;background:#fffbeb;font-size:12px;margin-top:8px}
+#p107_PT_12A_2_WZS_Shade[hidden]{display:none!important}
+#p107_PT_12A_2_WZS_Shade .k60-modalcontent{max-height:75vh;overflow:auto}
+#p107_PT_12A_2_WZS_Shade a{overflow-wrap:anywhere}
